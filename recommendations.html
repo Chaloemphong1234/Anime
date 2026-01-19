@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Anime Dashboard · แนะนำอนิเมะ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/theme.css" />
+</head>
+<body data-page="recommendations">
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo"></div>
+        <div>
+          <h1>Anime Dashboard</h1>
+          <p>แนะนำอนิเมะจากข้อมูล (Top 5)</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html" data-nav="overview"><span class="dot"></span> ภาพรวม</a>
+        <a href="recommendations.html" data-nav="recommendations"><span class="dot" style="background:var(--accent1); box-shadow:0 0 0 5px rgba(255,77,109,.12)"></span> แนะนำอนิเมะ</a>
+        <a href="authors.html" data-nav="authors"><span class="dot" style="background:var(--accent4); box-shadow:0 0 0 5px rgba(249,199,79,.12)"></span> ผู้จัดทำ</a>
+      </nav>
+
+      <div class="sb-footer">
+        <div class="userbox">
+          <div class="meta">
+            <b data-user-name>ผู้ใช้งาน</b>
+            <span data-user-username>@user</span>
+          </div>
+          <button class="btn small" data-logout>ออกจากระบบ</button>
+        </div>
+        <div style="margin-top:10px; color:var(--muted2); font-size:12px">© งานนำเสนอข้อมูลเพื่อการศึกษา</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div>
+          <h2 class="page-title">แนะนำอนิเมะ (Top 5)</h2>
+          <p class="subtitle">ท็อป 5 เรตติ้งสูงสุด และท็อป 5 แบบแยกตามประเภท (type)</p>
+        </div>
+        <span class="badge">เกณฑ์หลัก: <b>rating</b></span>
+      </div>
+
+      <div id="pageError" class="err"></div>
+
+      <section class="grid two">
+        <div class="card hero">
+          <h3 style="margin:0; font-size:16px">Top 5 เรตติ้งสูงสุด</h3>
+          <p class="subtitle">สรุปภาพรวมสำหรับการแนะนำอนิเมะที่คะแนนสูง</p>
+
+          <div style="overflow:auto; margin-top:10px">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th style="width:70px">อันดับ</th>
+                  <th>ชื่ออนิเมะ</th>
+                  <th style="width:110px">เรตติ้ง</th>
+                  <th style="width:140px">สมาชิก</th>
+                </tr>
+              </thead>
+              <tbody id="topRatingBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0; font-size:16px">กราฟเรตติ้ง (Top 5)</h3>
+          <p class="subtitle">ดูความแตกต่างของคะแนนแบบเห็นภาพ</p>
+          <div style="height:360px; margin-top:10px">
+            <canvas id="chartTop5"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <section id="byTypeWrap" style="margin-top:14px"></section>
+
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

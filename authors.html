@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Anime Dashboard · ผู้จัดทำ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/theme.css" />
+  </head>
+  <body data-page="authors">
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="logo"></div>
+          <div>
+            <h1>Anime Dashboard</h1>
+            <p>ข้อมูลผู้จัดทำ</p>
+          </div>
+        </div>
+
+        <nav class="nav">
+          <a href="index.html" data-nav="overview"
+            ><span class="dot"></span> ภาพรวม</a
+          >
+          <a href="recommendations.html" data-nav="recommendations"
+            ><span
+              class="dot"
+              style="
+                background: var(--accent1);
+                box-shadow: 0 0 0 5px rgba(255, 77, 109, 0.12);
+              "
+            ></span>
+            แนะนำอนิเมะ</a
+          >
+          <a href="authors.html" data-nav="authors"
+            ><span
+              class="dot"
+              style="
+                background: var(--accent4);
+                box-shadow: 0 0 0 5px rgba(249, 199, 79, 0.12);
+              "
+            ></span>
+            ผู้จัดทำ</a
+          >
+        </nav>
+
+        <div class="sb-footer">
+          <div class="userbox">
+            <div class="meta">
+              <b data-user-name>ผู้ใช้งาน</b>
+              <span data-user-username>@user</span>
+            </div>
+            <button class="btn small" data-logout>ออกจากระบบ</button>
+          </div>
+          <div style="margin-top: 10px; color: var(--muted2); font-size: 12px">
+            © งานนำเสนอข้อมูลเพื่อการศึกษา
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div class="topbar">
+          <div>
+            <h2 class="page-title">ข้อมูลผู้จัดทำ</h2>
+            <p class="subtitle">
+              จัดเรียงคำให้เป็นทางการ พร้อมระบุบทบาทหน้าที่
+            </p>
+          </div>
+          <span class="badge">ทีมงาน <b>2</b> คน</span>
+        </div>
+
+        <section class="card hero">
+          <div
+            class="grid"
+            style="grid-template-columns: repeat(2, minmax(0, 1fr))"
+          >
+            <div class="card kpi-card k1">
+              <div class="kpi">
+                <div class="icon">🧑‍💻</div>
+                <div>
+                  <div class="badge"><b>นายวุฒิพงศ์ นามรินทร์</b></div>
+                  <p class="subtitle" style="margin-top: 10px">
+                    รับผิดชอบการออกแบบและพัฒนาเว็บไซต์ (Front-end)
+                    รวมถึงการจัดทำโครงสร้างระบบเข้าสู่ระบบและส่วนแสดงผลข้อมูล
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card kpi-card k2">
+              <div class="kpi">
+                <div class="icon">🧾</div>
+                <div>
+                  <div class="badge"><b>นางสาวปรินทร แซ่นเง่า</b></div>
+                  <p class="subtitle" style="margin-top: 10px">
+                    รับผิดชอบการตรวจสอบความถูกต้องของข้อมูล
+                    การสรุปผลสำหรับการนำเสนอ และการจัดทำคู่มือประกอบการใช้งาน
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="assets/js/auth.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
